@@ -12,7 +12,11 @@
 
 ## Current status
 
-This repository publishes the public setup and security documentation for CMUX Android Connector. There is no approved public APK yet, so the download link becomes active with the first approved signed release.
+> **Independent project:** CMUX Android Connector is independently developed. It is not developed, sponsored, endorsed, or supported by Manaflow or the CMUX project.
+
+This repository publishes public setup and security documentation. **No public APK is currently available.** The download link will activate only after the mandatory security and release gates pass and an approved signed release is published.
+
+When a public release becomes available, install and use it at your own risk. Reasonable care has been taken to design, implement, and test the security controls, but no software can be guaranteed free from defects or vulnerabilities. Before installing, verify the APK SHA-256, package ID, version, and signing certificate against the release metadata. Keep both devices on the approved private Tailscale route, and never expose the gateway ports to the public internet.
 
 Do not install connector APKs copied from chat messages, file-sharing services, or unofficial mirrors.
 
