@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-labelledby="title description">
+  <title id="title">CMUX Android Connector</title>
+  <desc id="description">A blue terminal window on a dark rounded square.</desc>
+  <rect width="108" height="108" rx="24" fill="#101319"/>
+  <path fill="#0A84FF" d="M30 24h48c6.63 0 12 5.37 12 12v38c0 6.63-5.37 12-12 12H30c-6.63 0-12-5.37-12-12V36c0-6.63 5.37-12 12-12Z"/>
+  <path fill="#075EAF" d="M18 36h72v7H18Z"/>
+  <path fill="#FFF" d="M30 29a3.5 3.5 0 1 0 0 7 3.5 3.5 0 1 0 0-7m10 0a3.5 3.5 0 1 0 0 7 3.5 3.5 0 1 0 0-7M35 49l5-5 15 15-15 15-5-5 10-10Zm22 18h20v7H57Z"/>
+</svg>
