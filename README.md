@@ -6,9 +6,13 @@
 
 <p align="center">A secure Android companion for CMUX over Tailscale.</p>
 
+<p align="center">
+  <a href="https://github.com/demetre19/cmux-android-connector-public/releases/latest/download/CMUX-Android-Connector.apk"><strong>Download the latest APK</strong></a>
+</p>
+
 ## Current status
 
-This repository publishes the public setup and security documentation for CMUX Android Connector. There is no approved public APK yet. The official download location will be added here after stable release signing, licensing, security, and device-verification gates are complete.
+This repository publishes the public setup and security documentation for CMUX Android Connector. There is no approved public APK yet, so the download link becomes active with the first approved signed release.
 
 Do not install connector APKs copied from chat messages, file-sharing services, or unofficial mirrors.
 
@@ -60,8 +64,8 @@ Once signed releases are approved, the app will support:
 
 - **Check now** for a user-requested release check;
 - optional automatic checks, rate-limited to at most once every 24 hours;
-- verified in-app APK downloads from the governed GitHub Release endpoint;
-- a manual fallback that opens the approved release page.
+- verified in-app APK downloads from this repository's GitHub Releases;
+- a manual fallback that opens this public repository.
 
 Every downloaded APK must match the published SHA-256 checksum, connector package ID, newer version code, and release signing certificate pinned by the installed app. Android will still show its normal installation confirmation. The connector does not silently install updates or bypass platform security controls.
 
@@ -75,7 +79,7 @@ Every downloaded APK must match the published SHA-256 checksum, connector packag
 - `cmux_pairing_gateway.py`: authenticated Tailscale-only gateway
 - `cmux_pairing_helper.applescript`: user-facing one-time PIN helper source
 
-Approved APKs, checksums, provenance, and release notes will be published through the governed GitHub Releases endpoint rather than committed to repository history.
+Approved APKs, `update.json`, checksums, provenance, and release notes will be published through this repository's GitHub Releases rather than committed to repository history.
 
 ## Security boundary
 

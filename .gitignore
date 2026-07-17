@@ -3,6 +3,7 @@ __pycache__/
 *.py[cod]
 .env
 .env.*
+# Publish these as GitHub Release assets, never repository-history files.
 *.apk
 *.aab
 update.json
