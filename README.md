@@ -81,15 +81,36 @@ Every downloaded APK must match the published SHA-256 checksum, connector packag
 
 Approved APKs, `update.json`, checksums, provenance, and release notes will be published through this repository's GitHub Releases rather than committed to repository history.
 
-## Security boundary
+## Security and safe use
 
-- Never expose TCP 58465 or TCP 58466 to the public internet.
-- Never place a PIN, bearer token, reusable device secret, Mac password, or signing key in a QR code, issue, log, or release artifact.
-- Keep terminal text, keystrokes, clipboard contents, prompts, tokens, and sensitive paths out of analytics and persistent logs.
-- Stop temporary SSH, ADB, RustDesk, and port-forward access after maintenance.
-- Revoke the saved phone credential before selling, resetting, or replacing either device.
+CMUX Android Connector is designed to work only across a private Tailscale network. Normal use should not require router port forwarding, a public IP address, SSH, ADB, RustDesk, or a public relay.
 
-Report suspected vulnerabilities through a private GitHub security advisory. Do not include credentials, terminal contents, or private network details in a public issue.
+### Set up the connection safely
+
+- Install the official Tailscale app on both the Android device and the Mac, and sign both devices into the same private tailnet.
+- Follow [SECURE-INSTALL.md](SECURE-INSTALL.md). The installer checks that only the selected phone can reach the connector gateway.
+- Never expose TCP 58465 or TCP 58466 through a router, public firewall rule, public tunnel, or relay. TCP 58465 is the raw CMUX listener. TCP 58466 is the authenticated phone gateway. Both must remain private.
+- Stop setup if the phone can connect directly to TCP 58465, if an unapproved device can reach TCP 58466, or if either port is reachable from the public internet.
+
+### Protect pairing and app access
+
+- Enter the one-time pairing PIN only in CMUX Android Connector. It expires after two minutes and should never be shared, photographed, pasted into an issue, or stored in notes.
+- The connector will not ask you to paste a Mac password, bearer token, signing key, or reusable device secret into the app or a QR code. Stop if any instructions ask you to do this.
+- Install APKs only from this repository's approved GitHub Releases. Avoid APKs sent through chat, email, file-sharing services, or unofficial mirrors.
+- Revoke the saved phone credential before selling, resetting, replacing, or giving away either device.
+
+### Treat terminal sessions as private
+
+Terminal screens can contain commands, source code, file paths, clipboard contents, tokens, and other private information. Do not include terminal screenshots or copied terminal text in public issues. After maintenance, close temporary SSH, ADB, RustDesk, and port-forward sessions.
+
+### If a device is lost or something looks wrong
+
+1. Disconnect or remove the affected device from your Tailscale network.
+2. On the Mac, run `./install_secure_cmux_connector.sh --revoke` to invalidate the saved phone credential.
+3. Remove any public port-forward or firewall rule that exposes TCP 58465 or TCP 58466.
+4. Report the problem through a [private GitHub security advisory](https://github.com/demetre19/cmux-android-connector-public/security/advisories/new).
+
+When reporting a vulnerability, include the app version, Android version, what you expected, and the steps that caused the problem. Remove credentials, terminal contents, private hostnames, IP addresses, and sensitive file paths before submitting.
 
 ## Repository scope
 
