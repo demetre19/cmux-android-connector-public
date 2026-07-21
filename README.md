@@ -121,3 +121,7 @@ When reporting a vulnerability, include the app version, Android version, what y
 This is the clean public distribution repository. Private engineering history, product requirement documents, implementation evidence, Android source, tests, credentials, and signing material are intentionally not published here.
 
 No project license is granted by this repository until the licensing gate is resolved. Third-party notices and complete license texts will ship with an approved APK release.
+
+---
+
+Brought to you by [SEO Time Machines](https://seotimemachines.com/).
