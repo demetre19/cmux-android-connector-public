@@ -24,6 +24,8 @@ Do not install connector APKs copied from chat messages, file-sharing services, 
 
 CMUX Android Connector lets an Android 10+ phone or tablet reach a Mac running CMUX without exposing CMUX or a shell to the public internet. It provides Android-native access to authoritative CMUX workspaces, terminal rendering and input, the single-pane browser, and terminal-bound agent chat when the connected host advertises those capabilities.
 
+On compact phones, the terminal detail header remains a single row: **Terminal**, **Image** when an exact terminal-bound upload target is available, **Browser**, and a down-chevron immediately to the right of **Browser**. The chevron expands or collapses the terminal shortcut panel. This compact arrangement is the app's standard layout.
+
 The production route is deliberately narrow:
 
 ```text
